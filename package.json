@@ -1,0 +1,14 @@
+{
+  "name": "npm-package---@near-react/account-picker",
+  "version": "1.0.0",
+  "description": "Build a React component for account picker.  **THE VIRAL LOOP:** React dev needs account picker \u2192 Us",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "keywords": [
+    "near",
+    "ai"
+  ],
+  "license": "MIT"
+}
